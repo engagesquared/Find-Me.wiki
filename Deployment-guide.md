@@ -124,7 +124,7 @@ At this point you should have the following 5 values:
 ## 5. Install Bot app 
 1. Go to the "More added apps" on the left side of Teams
 1.  Find "Find Me" app in the list. Click on it
-![Screenshot](/.attachments/Screenshot%202021-04-16%20181556-b2f48c32-8ea4-43e8-bc2f-e9161f3d9f2d.png)
+![Screenshot](./.attachments/Screenshot%202021-04-16%20181556-b2f48c32-8ea4-43e8-bc2f-e9161f3d9f2d.png)
 1. In the app details page, select "Add"
 1. Find Me is now added to Teams. You can access the app in Teams from the left pane.
 
