@@ -2,7 +2,7 @@
 
 You can find FindMeWebApp app service in Azure Portal in FindMe resource group. There is only one resource of "App Service" type.
 
-![Screenshot](/.attachments/Screenshot%202021-04-17%20223022-cc8ad1ef-88df-418a-be3d-7e2b2f0e6e56.png)
+![Screenshot](./.attachments/Screenshot%202021-04-17%20223022-cc8ad1ef-88df-418a-be3d-7e2b2f0e6e56.png)
 
 Application Settings
 
@@ -28,7 +28,7 @@ Connections strings
 
 You can find FindMeFunc function app service in Azure Portal in FindMe resource group. There is only one resource of "Function App" type.
 
-![Screenshot](/.attachments/Screenshot%202021-04-17%20223514-a4ddf214-7e10-4b72-88ae-4cd490693012.png)
+![Screenshot](./.attachments/Screenshot%202021-04-17%20223514-a4ddf214-7e10-4b72-88ae-4cd490693012.png)
 
 Application Settings
 
