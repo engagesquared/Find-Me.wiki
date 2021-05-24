@@ -1,6 +1,6 @@
 # Find Me App
 
-|[Deployment Guide](/Deployment-guide)|[User Guide](/User-Guide)|[Configuration](/Configuration)|[Architecture](/Architecture-diagram)|[Cost estimates](/Cost-estimates)| [Smoke Test](/Smoke-Test) | [Uninstallation](/Uninstallation-Steps) 
+|[Deployment Guide](./Deployment-guide)|[User Guide](./User-Guide)|[Configuration](./Configuration)|[Architecture](./Architecture-diagram)|[Cost estimates](./Cost-estimates)| [Smoke Test](./Smoke-Test) | [Uninstallation](./Uninstallation-Steps) 
 |-|-|-|-|-|-|-|
 
 
