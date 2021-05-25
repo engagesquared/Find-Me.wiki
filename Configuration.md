@@ -15,6 +15,7 @@ Application Settings
 | FMTenantId| Tenant Id |
 | HostBaseUrl | Base url of the web app (https://xxx.azurewebsites.net) |
 | FMAppConnectionName | OAuth connection string name from Bot registration settings |
+| FMDisableChangeManager | Disable possibility of changing Manager from the Bot |
 
 Connections strings
 

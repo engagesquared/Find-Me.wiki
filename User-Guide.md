@@ -63,7 +63,11 @@ Go to Change Manager in the suggested actions or type ‘Change Manager’. Sear
 **Step Eleven: Add Emergency Information**	
 Go to My Emergency info in the suggested actions or type ‘My emergency info’. Here you can check your emergency contact details and edit them as required. These details can only be seen by your manager. 
 ![image.png](./.attachments/image-840ff3b6-20d7-4b1b-b98e-1113f8e5bf3d.png)
+
+**Step Twelve: See your Team's Statuses** 	
+Type ‘Team Status’ into the conversation (this does not appear in suggested actions as it is only a manager action). You will see a list of everyone in your team and their individual status's and whether they are IN or OUT. 
+![image.png](./.attachments/image-d12d1dc3-1c54-4216-a22e-ccd521d950c5.png)
 	 
-**Step Twelve: See a Report** 	
+**Step Thirteen: See a Report** 	
 Type ‘Team Report’ into the conversation (this does not appear in suggested actions). Allow the BOT permission to add the report to your OneDrive. This report displays the status information and schedules of your team members in a CSV file. 
 ![image.png](./.attachments/image-b5ce5ecc-9c3e-4ee6-bcc1-d946656d8df5.png) 

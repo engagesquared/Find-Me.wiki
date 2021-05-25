@@ -113,6 +113,8 @@ At this point you should have the following 5 values:
 
 1. Change the `<<botId>>` placeholder in the botId setting to be the Application (client) ID of FindMeBOT AAD App value - from section 1. Please note that there are two places in the manifest where you will need to update Bot ID.
 
+1. Remove "Change my manager" command from "commands" section of the bot, if you want to disable it. Also update Bot app settings to disable it [here](./Configuration)
+
 1. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
     * Name this package `FindMeBot.zip`.
     * Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.  
