@@ -28,8 +28,7 @@ You will be notified via Teams message 10 minutes before your status is due to e
 
 **Step Seven: Overdue Status**	
 As a manager, you will be notified if anyone in your team has an overdue status over 15 minutes. You can click to request a status from this employee from this notification, which will send them a message prompting them to update it. The employee’s emergency contact details are available to you if the employee is still unresponsive after this prompt. 
-![image.png](./.attachments/image-de0954df-dedf-4157-98de-f58176fdac5f.png)	 
-
+![image.png](./.attachments/image-692ecd9b-f132-42bd-b01d-9fef6f902674.png)
 
 
 **Step Eight: Search Employees**	
@@ -54,8 +53,7 @@ If you are a standard hours worker, you will be prompted once to provide your wo
  
 **Step Ten: Change your Manager**	
 Go to Change Manager in the suggested actions or type ‘Change Manager’. Search for the name of the manager you want to assign. Select your new manager from the list. This person will now have access to your emergency details, sensitive location and will get alerts when your status goes beyond the expire time. 
-![image.png](./.attachments/image-dc0430f1-2bd2-468c-a221-d0292580cc89.png)
-
+![image.png](./.attachments/image-0c1ed1c5-56bf-4153-9a56-9965db042981.png)
 
 
 
